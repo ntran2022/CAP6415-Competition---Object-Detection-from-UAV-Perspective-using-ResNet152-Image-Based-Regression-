@@ -28,7 +28,7 @@ The following files and folders are required:
 
 -   **`Images.zip`** (1.51 GB): Contains the training and validation
     image folders.
-    **`ObjectDetectionFromUAVPerspective-testset`** (30.5 MB): Contains the test image folder missing from the Images.zip file.
+-   **`ObjectDetectionFromUAVPerspective-testset`** (30.5 MB): Contains the test image folder missing from the Images.zip file.
 -   **`training.csv`**: Contains the training image filenames and their
     corresponding vehicle and people counts.
 -   **`test.csv`**: Contains the test image filenames used to generate
