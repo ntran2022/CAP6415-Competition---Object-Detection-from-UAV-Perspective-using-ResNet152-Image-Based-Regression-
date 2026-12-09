@@ -1,4 +1,5 @@
 # Vehicle Counting Using Deep Learning
+# Nhat-Huy Tran
 
 ## 1. Project Overview
 
