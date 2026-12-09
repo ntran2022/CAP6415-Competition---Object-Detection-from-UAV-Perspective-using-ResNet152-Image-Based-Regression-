@@ -1,4 +1,4 @@
-# Vehicle Counting Using Deep Learning
+# Object Detection Counting Using ResNet152 Image Based Regression
 # Nhat-Huy Tran
 
 Link to Kaggle Competition: https://www.kaggle.com/competitions/cap6415-competition-object-detection-from-uav-perspective/overview
