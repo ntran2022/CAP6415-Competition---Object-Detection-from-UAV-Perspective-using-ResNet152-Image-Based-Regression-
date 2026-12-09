@@ -250,7 +250,7 @@ Generative AI, including ChatGPT and Gemini, was used for assistance during the 
 
 AI assistance was used for:
 - Troubleshooting and debugging Python and PyTorch code
-- Understanding model architecture, Training procedures, and Implementation details such as computational resource reduction for implementing ResNet152
+- Understanding model architecture, Training procedures, and Implementation details and potential improvements such as computational resource reduction for implementing ResNet152
 - Reviewing project documentation
 - Discussion of model training performance and potential improvements such as gradient scaling and use of log1p to help with outliers
 
