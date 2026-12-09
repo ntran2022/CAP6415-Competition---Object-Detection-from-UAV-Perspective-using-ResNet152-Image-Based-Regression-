@@ -231,3 +231,14 @@ The generated CSV uses the same three columns as the training dataset:
 Upload the generated CSV file to the **CAP6415 Competition - Object
 Detection from UAV Perspective** Kaggle competition submission page for
 public and private leaderboard evaluation.
+
+## Reproducibility
+1. Obtain the required dataset files and arrange the folders as above.
+2. Open a Google Colab notebook or import this Colab notebook.
+3. Import the required libraries and Mount Google Drive
+4. Configure the dataset, image directory, model checkpoint paths, and outputs for the CSV and PTH files
+5. Configure the runtime to use a GPU such as a T4 GPU or an equivalent variant. CPU is another option but will result in slower training and validation
+6. Click the "Run All" button to train and validate the model.
+7. Run test predictions to generate the Kaggle submission CSV. If a pth model is already available, configure the weights_path to read the pth.
+
+Public leaderboard score: 7.59
