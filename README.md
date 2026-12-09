@@ -200,7 +200,7 @@ The test prediction pipeline consists of the following steps:
     without vehicle and people count labels.
 2.  **Verify images:** Check whether each image listed in the CSV exists
     in the test image directory. If there are missing images, the pipeline will
-    switch the TEST_DIR to fill in the missing images for the competition.
+    switch from the VAL_DIR to the TEST_DIR to fill in the missing images for the competition.
 4.  **Preprocess images:** Resize images to `512 × 512` pixels, convert
     them to floating-point tensors, and normalize them using the
     ImageNet mean and standard deviation, as in the validation
