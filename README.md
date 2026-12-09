@@ -28,6 +28,7 @@ The following files and folders are required:
 
 -   **`Images.zip`** (1.51 GB): Contains the training and validation
     image folders.
+    **`ObjectDetectionFromUAVPerspective-testset`** (30.5 MB): Contains the test image folder missing from the Images.zip file.
 -   **`training.csv`**: Contains the training image filenames and their
     corresponding vehicle and people counts.
 -   **`test.csv`**: Contains the test image filenames used to generate
@@ -198,16 +199,16 @@ The test prediction pipeline consists of the following steps:
 1.  **Load test data:** Read `test.csv`, which contains image filenames
     without vehicle and people count labels.
 2.  **Verify images:** Check whether each image listed in the CSV exists
-    in the test image directory. The number of missing images is
-    displayed.
-3.  **Preprocess images:** Resize images to `512 × 512` pixels, convert
+    in the test image directory. If there are missing images, the pipeline will
+    switch the TEST_DIR to fill in the missing images for the competition.
+4.  **Preprocess images:** Resize images to `512 × 512` pixels, convert
     them to floating-point tensors, and normalize them using the
     ImageNet mean and standard deviation, as in the validation
     transform.
-4.  **Load the trained model:** Re-create the pretrained ResNet152
+5.  **Load the trained model:** Re-create the pretrained ResNet152
     architecture with the same regression head used during training,
     then load the weights from the best-performing `.pth` checkpoint.
-5.  **Apply test-time augmentation (TTA):** Generate two predictions for
+6.  **Apply test-time augmentation (TTA):** Generate two predictions for
     each image:
     -   The original image.
     -   A horizontally flipped version of the image.
@@ -216,7 +217,7 @@ The test prediction pipeline consists of the following steps:
     vehicle and people count estimates. Convert predictions from the log
     scale back to the original count scale and round them to integer
     counts.
-6.  **Generate the submission CSV:** Combine the predictions with the
+7.  **Generate the submission CSV:** Combine the predictions with the
     original image filenames and export the results. The notebook
     description also refers to exporting the results to a `.pth` file in
     Google Drive before producing the CSV.
