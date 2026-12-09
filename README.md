@@ -244,3 +244,14 @@ public and private leaderboard evaluation.
 7. Run test predictions to generate the Kaggle submission CSV. If a pth model is already available, configure the weights_path to read the pth.
 
 Public leaderboard score: 7.59
+
+## AI Usage Acknowledgement
+Generative AI, including ChatGPT and Gemini, was used for assistance during the development of the solution for the competition
+
+AI assistance was used for:
+- Troubleshooting and debugging Python and PyTorch code
+- Understanding model architecture, Training procedures, and Implementation details such as computational resource reduction for implementing ResNet152
+- Reviewing project documentation
+- Discussion of model training performance and potential improvements such as gradient scaling and use of log1p to help with outliers
+
+AI suggestions were evaluated before being implemented into the project's preprocessing, model training/evaluation, and final prediction pipelines.
